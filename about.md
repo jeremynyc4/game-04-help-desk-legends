@@ -6,7 +6,7 @@ players: Olds
 # ---- Credit. All optional. Leave a line blank to leave it off. ----
 made_by: Jeremy Wallace-Segall
 linkedin: https://www.linkedin.com/in/jeremynyc/
-headshot:
+headshot: JWS.PNG
 public_credit_ok: yes
 ---
 
